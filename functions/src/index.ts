@@ -32,4 +32,5 @@ export const helloWorld = onRequest((request, response) => {
 });
 
 export { menuSuggestion } from "./genkit-sample";
+export { intentClassificationFlow, interviewFlow, criticFlow, architectFlow } from "./ziely-flows";
 
